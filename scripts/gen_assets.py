@@ -162,10 +162,10 @@ KICKER = "FULL-STACK + AI  /  VIT PUNE"
 STATUS = "OPEN TO INTERNSHIPS"
 
 STATS = [
+    ("HACKATHON '26", "Top 4"),
     ("VEIL RECALL", "95%"),
     ("ZERO-DAY GAIN", "+28.6 pts"),
-    ("C++17 ENDPOINTS", "24"),
-    ("BENCHMARK CASES", "200"),
+    ("CGPA", "8.8"),
 ]
 
 GLOBE = dict(cx=808, cy=236, r=156, tilt=math.radians(22), period=28.0)
@@ -327,26 +327,28 @@ def hero(t):
         f"@keyframes odo{{from{{transform:translateY({num(roll)}px)}}}}"
     )
     return svg(582, "".join(b), "Sameera Watharkar. Full-stack and AI, VIT Pune. Designer brain, engineer hands. "
-               "Open to internships. Veil: 95% recall. Clinch: +28.6 points on zero-day detection. "
-               "Beacon: 24 C++17 endpoints. 200 benchmark cases.", css)
+               "Open to internships. Top 4 at a 2026 hackathon. Veil: 95% recall. "
+               "Clinch: +28.6 points on zero-day detection. CGPA 8.8.", css)
 
 
 # ── record ──────────────────────────────────────────────────────────────
 RECORD = [
+    ("Top 4", "Vishwakarandak Hackathon",
+     "Veil, built in 24 hours by a team of three, out of 100+ teams.", "2026"),
     ("Head of Web Development", "CSA",
-     "Lead the club's developers. Review code, ship club sites and student portals.", "LEADERSHIP"),
-    ("Contributor", "GirlScript Summer of Code",
-     "Open-source PRs and code review. Built a React chatbot given back to the community.", "APR — JUN 2026"),
+     "Lead 7 developers. Review code, coordinate deploys, ship club sites and portals.", "SEP — NOW"),
+    ("2 PRs merged", "GSSoC · Hacktoberfest",
+     "Open-source code review and Git workflows. Built a React chatbot for the community.", "2026"),
     ("95% recall", "Veil",
      "At 5% false positives on a 200-case benchmark. Every scan stays on the device.", "PRIVACY"),
     ("+28.6 pts", "Clinch",
      "Gain on zero-day fraud after synthetic attackers fed the analyst feedback loop.", "SECURITY"),
-    ("24 endpoints", "Beacon",
-     "A healthcare platform with its whole backend hand-written in C++17 + OpenSSL 3.", "SYSTEMS"),
     ("Design Coordinator", "Abhivriddhi",
-     "Event graphics, posters and branding in Figma and Canva. Student Council volunteer.", "DESIGN"),
+     "Event graphics, posters and branding in Figma, Canva and Adobe Express.", "2026 —"),
+    ("Silver medal", "Wushu Sanda",
+     "Full-contact combat, Khasdar Krida Mahotsav.", "MARTIAL ARTS"),
     ("B.Tech, Computer Engg.", "VIT Pune",
-     "Second year. Off duty: drawing, UI design and martial arts.", "2025 — 29"),
+     "CGPA 8.8. Speaks English, Hindi, Marathi and German.", "2025 — 29"),
 ]
 
 
@@ -368,9 +370,10 @@ def record(t):
         b.append(p(MONO.path(detail, 16, 64, y + 85), t["muted"], delay=dl + 0.05))
         b.append(rule(y + row, t["faint"], dl + 0.1))
     h = top + len(RECORD) * row + 2
-    return svg(h, "".join(b), "Record: Head of Web Development at CSA; GirlScript Summer of Code 2026 "
-               "contributor; Veil, 95% recall; Clinch, +28.6 points on zero-day fraud; Beacon, 24 C++17 "
-               "endpoints; design coordinator at Abhivriddhi; B.Tech Computer Engineering, VIT Pune.")
+    return svg(h, "".join(b), "Record: Top 4 at Vishwakarandak Hackathon 2026; Head of Web Development at CSA; "
+               "2 PRs merged in GSSoC and Hacktoberfest; Veil, 95% recall; Clinch, +28.6 points on zero-day "
+               "fraud; Design Coordinator at Abhivriddhi; silver medal in Wushu Sanda; B.Tech Computer "
+               "Engineering, VIT Pune, CGPA 8.8.")
 
 
 # ── signal: the last year of contributions ──────────────────────────────
@@ -511,7 +514,7 @@ if __name__ == "__main__":
         "record": record,
         "signal": lambda t: signal(t, total, weeks, live),
         "work": lambda t: section(t, 3, "WORK", "SELECTED"),
-        "oss": lambda t: section(t, 4, "OPEN SOURCE", "GSSOC 2026"),
+        "oss": lambda t: section(t, 4, "OPEN SOURCE", "2 MERGED"),
         "toolkit": lambda t: section(t, 5, "TOOLKIT", "DAILY DRIVERS"),
         "links": lambda t: section(t, 6, "ELSEWHERE", "SAY HI"),
         "footer": footer,

@@ -1,18 +1,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Sameera Watharkar. Full-stack and AI, VIT Pune. Designer brain, engineer hands. Open to internships. Veil: 95% recall. Clinch: +28.6 points on zero-day detection. Beacon: 24 C++17 endpoints.">
+  <img src="assets/hero-light.svg" width="100%" alt="Sameera Watharkar. Full-stack and AI, VIT Pune. Designer brain, engineer hands. Open to internships. Top 4 at a 2026 hackathon, 95% recall on Veil, +28.6 points on zero-day detection with Clinch, CGPA 8.8.">
 </picture>
 
 <br><br>
 
-Computer Engineering at VIT Pune, Head of Web Development at CSA, open to internships.
+Second-year Computer Engineering at VIT Pune, Head of Web Development at CSA, Top 4 at Vishwakarandak Hackathon '26. Open to internships.
 I like software that's clever under the hood and considered on the surface: solid logic behind an interface that feels like someone cared.
 
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/record-dark.svg">
-  <img src="assets/record-light.svg" width="100%" alt="Record. 01: Head of Web Development, CSA. 02: Contributor, GirlScript Summer of Code 2026. 03: 95% recall, Veil. 04: +28.6 points on zero-day fraud, Clinch. 05: 24 endpoints, Beacon. 06: Design Coordinator, Abhivriddhi. 07: B.Tech Computer Engineering, VIT Pune.">
+  <img src="assets/record-light.svg" width="100%" alt="Record. 01: Top 4, Vishwakarandak Hackathon 2026. 02: Head of Web Development, CSA. 03: 2 PRs merged, GSSoC and Hacktoberfest. 04: 95% recall, Veil. 05: +28.6 points on zero-day fraud, Clinch. 06: Design Coordinator, Abhivriddhi. 07: Silver medal, Wushu Sanda. 08: B.Tech Computer Engineering, VIT Pune, CGPA 8.8.">
 </picture>
 
 <br><br>
@@ -29,14 +29,14 @@ I like software that's clever under the hood and considered on the surface: soli
   <img src="assets/work-light.svg" width="100%" alt="Work">
 </picture>
 
-**[Veil](https://github.com/sameera-7-hash/Veil)** &nbsp;<sub>TypeScript · React · FastAPI · Chrome MV3 · Ollama</sub><br>
-Catches secrets before they reach an AI chatbot, then rewrites the prompt with task-preserving redactions so the AI still does the job. Context windows and Shannon entropy find what regex misses: 95% recall at 5% false positives on 200 cases. PDF, Word, Excel and images are scanned on the device.
+**[Veil](https://github.com/sameera-7-hash/Veil)** &nbsp;<sub>TypeScript · React · Express · FastAPI · Chrome MV3 · Tesseract.js · Ollama</sub><br>
+Top 4 of 100+ teams at Vishwakarandak '26, built in 24 hours by three of us. Catches secrets before they reach an AI chatbot, then rewrites the prompt with task-preserving redactions so the AI still does the job. Context windows and Shannon entropy find what regex misses: 95% recall at 5% false positives on 200 cases. PDF, Word, Excel and images are scanned in the browser with PDF.js, Mammoth.js and Tesseract.js, so nothing leaves the device.
 
-**[Clinch](https://github.com/sameera-7-hash/Clinch)** &nbsp;<sub>Python · FastAPI · XGBoost · NetworkX · Supabase</sub><br>
+**[Clinch](https://github.com/sameera-7-hash/Clinch)** &nbsp;<sub>Python · FastAPI · scikit-learn · XGBoost · NetworkX · React · Supabase</sub><br>
 A fraud detector that hires its own attackers. Rules, ML, anomaly detection, graph analysis and RAG reasoning fuse into one risk score, and every blind spot the synthetic agents find is fed back. +28.6 points on zero-day attacks.
 
-**[Beacon](https://github.com/sameera-7-hash/Beacon-OOP-CP)** &nbsp;<sub>C++17 · OpenSSL 3 · CMake · React</sub><br>
-Triage, emergency guidance and live appointment slots for patients, doctors and nurses, with encrypted, tamper-evident records. 24 REST endpoints from a backend written by hand in C++17.
+**[Beacon](https://github.com/sameera-7-hash/Beacon-OOP-CP)** &nbsp;<sub>C++17 · cpp-httplib · OpenSSL 3 · CMake · Docker · React</sub><br>
+Triage, emergency guidance and live appointment slots for patients, doctors and nurses, with encrypted, tamper-evident records. 24 REST endpoints from a backend written by hand in C++17, built on queues, heaps, stacks and hash maps.
 
 <details>
 <summary><sub>HOW VEIL AND CLINCH WORK ↓</sub></summary>
@@ -86,8 +86,8 @@ An interactive dashboard on movie performance.
   <img src="assets/oss-light.svg" width="100%" alt="Open source">
 </picture>
 
-**GirlScript Summer of Code** &nbsp;<sub>April – June 2026</sub><br>
-Contributed to open-source repositories through code review and collaborative Git workflows, and built a React chatbot that went back to the community.
+**GirlScript Summer of Code** &nbsp;<sub>April – June 2026</sub> &nbsp;·&nbsp; **Hacktoberfest** &nbsp;<sub>2026</sub><br>
+2 pull requests merged across open-source repositories, through code review and collaborative Git workflows. Also built a React chatbot and contributed it to the community.
 
 <br>
 
@@ -96,12 +96,13 @@ Contributed to open-source repositories through code review and collaborative Gi
   <img src="assets/toolkit-light.svg" width="100%" alt="Toolkit">
 </picture>
 
-**Languages** &nbsp;<sub>C · C++17 · Python · Rust · JavaScript · TypeScript · HTML · CSS</sub><br>
+**Languages** &nbsp;<sub>C · C++17 · Python · Rust · JavaScript · TypeScript · SQL · HTML · CSS</sub><br>
 **Frontend & design** &nbsp;<sub>React · Vite · Tailwind · Figma</sub><br>
-**Backend, data & AI** &nbsp;<sub>FastAPI · Flask · Django · Express · Pandas · NumPy · scikit-learn</sub><br>
-**Databases** &nbsp;<sub>SQLite · PostgreSQL · MongoDB · Elasticsearch · Supabase · Firebase</sub><br>
-**Tools** &nbsp;<sub>Git · Docker · Linux · CMake · VS Code</sub><br>
-**Learning now** &nbsp;<sub>LangChain · LangGraph · system design · DSA</sub>
+**Backend, data & AI** &nbsp;<sub>FastAPI · Flask · Django · Express · Pandas · NumPy · scikit-learn · LangChain</sub><br>
+**Databases** &nbsp;<sub>SQLite · PostgreSQL · MongoDB · Elasticsearch · Supabase · Firebase · Snowflake</sub><br>
+**Tools** &nbsp;<sub>Git · GitHub · GitLab · Docker · Linux · CMake · VS Code</sub><br>
+**Spoken** &nbsp;<sub>English · Hindi · Marathi · German</sub><br>
+**Learning now** &nbsp;<sub>LangGraph · system design · DSA</sub>
 
 <br>
 
@@ -110,7 +111,7 @@ Contributed to open-source repositories through code review and collaborative Gi
   <img src="assets/links-light.svg" width="100%" alt="Elsewhere">
 </picture>
 
-[Email](mailto:sameera.1251070714@vit.edu) &nbsp;↗ &emsp; [LinkedIn](https://www.linkedin.com/in/sameera-w-31385436b/) &nbsp;↗ &emsp; [GitHub](https://github.com/sameera-7-hash) &nbsp;↗ &emsp; Discord &nbsp;<sub>starstruck_sou1</sub>
+[LinkedIn](https://www.linkedin.com/in/sameera-w-31385436b/) &nbsp;↗ &emsp; [GitHub](https://github.com/sameera-7-hash) &nbsp;↗ &emsp; Discord &nbsp;<sub>starstruck_sou1</sub>
 
 <br>
 

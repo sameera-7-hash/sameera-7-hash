@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Sameera Watharkar. Full-stack and AI, VIT Pune. Designer brain, engineer hands. Open to internships. Top 4 at a 2026 hackathon, 95% recall on Veil, +28.6 points on zero-day detection with Clinch, CGPA 8.8.">
+  <img src="assets/hero-light.svg" width="100%" alt="Sameera Watharkar. Full-stack and AI, VIT Pune. Designer brain, engineer hands. Open to internships. Top 4 at a 2026 hackathon, 95% recall on Veil, +28.6 points on zero-day detection with Clinch, leading a team of 7 developers.">
 </picture>
 
 <br><br>
@@ -12,7 +12,7 @@ I like software that's clever under the hood and considered on the surface: soli
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/record-dark.svg">
-  <img src="assets/record-light.svg" width="100%" alt="Record. 01: Top 4, Vishwakarandak Hackathon 2026. 02: Head of Web Development, CSA. 03: 2 PRs merged, GSSoC and Hacktoberfest. 04: 95% recall, Veil. 05: +28.6 points on zero-day fraud, Clinch. 06: Design Coordinator, Abhivriddhi. 07: Silver medal, Wushu Sanda. 08: B.Tech Computer Engineering, VIT Pune, CGPA 8.8.">
+  <img src="assets/record-light.svg" width="100%" alt="Record. 01: Top 4, Vishwakarandak Hackathon 2026. 02: Head of Web Development, CSA. 03: 2 PRs merged, GSSoC and Hacktoberfest. 04: 95% recall, Veil. 05: +28.6 points on zero-day fraud, Clinch. 06: Design Coordinator, Abhivriddhi. 07: Silver medal, Wushu Sanda. 08: B.Tech Computer Engineering, VIT Pune.">
 </picture>
 
 <br><br>

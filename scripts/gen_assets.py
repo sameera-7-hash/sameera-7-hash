@@ -165,7 +165,7 @@ STATS = [
     ("HACKATHON '26", "Top 4"),
     ("VEIL RECALL", "95%"),
     ("ZERO-DAY GAIN", "+28.6 pts"),
-    ("CGPA", "8.8"),
+    ("TEAM I LEAD", "7 devs"),
 ]
 
 GLOBE = dict(cx=808, cy=236, r=156, tilt=math.radians(22), period=28.0)
@@ -328,7 +328,7 @@ def hero(t):
     )
     return svg(582, "".join(b), "Sameera Watharkar. Full-stack and AI, VIT Pune. Designer brain, engineer hands. "
                "Open to internships. Top 4 at a 2026 hackathon. Veil: 95% recall. "
-               "Clinch: +28.6 points on zero-day detection. CGPA 8.8.", css)
+               "Clinch: +28.6 points on zero-day detection. Leads a team of 7 developers.", css)
 
 
 # ── record ──────────────────────────────────────────────────────────────
@@ -348,7 +348,7 @@ RECORD = [
     ("Silver medal", "Wushu Sanda",
      "Full-contact combat, Khasdar Krida Mahotsav.", "MARTIAL ARTS"),
     ("B.Tech, Computer Engg.", "VIT Pune",
-     "CGPA 8.8. Speaks English, Hindi, Marathi and German.", "2025 — 29"),
+     "Second year. Speaks English, Hindi, Marathi and German.", "2025 — 29"),
 ]
 
 
@@ -373,7 +373,7 @@ def record(t):
     return svg(h, "".join(b), "Record: Top 4 at Vishwakarandak Hackathon 2026; Head of Web Development at CSA; "
                "2 PRs merged in GSSoC and Hacktoberfest; Veil, 95% recall; Clinch, +28.6 points on zero-day "
                "fraud; Design Coordinator at Abhivriddhi; silver medal in Wushu Sanda; B.Tech Computer "
-               "Engineering, VIT Pune, CGPA 8.8.")
+               "Engineering, VIT Pune.")
 
 
 # ── signal: the last year of contributions ──────────────────────────────
